@@ -1,6 +1,763 @@
 {
  "items": [
   {
+   "id": "879605e5d76e3861",
+   "title": "ESPN：雄鹿与特伦特的相关重大处罚或在新年后宣布",
+   "url": "https://m.hupu.com/bbs/644728613",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:58:39+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "bucks"
+   ],
+   "players": [
+    "gary-trent-jr"
+   ]
+  },
+  {
+   "id": "266cf9406c69aa78",
+   "title": "Mannix：掘金已经将卡梅伦-约翰逊摆上交易货架",
+   "url": "https://m.hupu.com/bbs/644728599",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:57:44+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets"
+   ],
+   "players": []
+  },
+  {
+   "id": "88c42532001bd991",
+   "title": "Mannix：凯尔特人一直与奇才在接洽，奇才为浓眉标价2首轮",
+   "url": "https://m.hupu.com/bbs/644728507",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:52:07+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "celtics",
+    "wizards"
+   ],
+   "players": [
+    "anthony-davis"
+   ]
+  },
+  {
+   "id": "ffa6e41f4f03a795",
+   "title": "Friedell：巴特勒希望留在勇士，并于今夏天签下一份新约",
+   "url": "https://m.hupu.com/bbs/644728456",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:48:50+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "warriors"
+   ],
+   "players": [
+    "jimmy-butler"
+   ]
+  },
+  {
+   "id": "deb30f7eb4005748",
+   "title": "勇记：若勇士想交易得到布克，太阳会索要伦德博格",
+   "url": "https://m.hupu.com/bbs/644728414",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:46:20+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "warriors",
+    "suns"
+   ],
+   "players": [
+    "devin-booker"
+   ]
+  },
+  {
+   "id": "ca5fd96f5a81f51a",
+   "title": "Sidery：灰熊对默里有浓厚兴趣，有足够的筹码和空间得到他",
+   "url": "https://m.hupu.com/bbs/644728336",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:42:41+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "grizzlies"
+   ],
+   "players": []
+  },
+  {
+   "id": "17bc27d1173af9a2",
+   "title": "Sidery：黄蜂愿意交易施罗德，若他被交易或创NBA历史纪录",
+   "url": "https://m.hupu.com/bbs/644728292",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:39:52+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "hornets"
+   ],
+   "players": []
+  },
+  {
+   "id": "ad9a064854a0d0f0",
+   "title": "巴特勒谈指导伦德博格：光说还不够，我等不及上场做给他看",
+   "url": "https://m.hupu.com/bbs/644728250",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:37:11+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "jimmy-butler"
+   ]
+  },
+  {
+   "id": "76b483d98983d64b",
+   "title": "加比-威廉姆斯：总决赛1-2落后时，我重看了库里22年G4集锦",
+   "url": "https://m.hupu.com/bbs/644728243",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:36:55+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "stephen-curry"
+   ]
+  },
+  {
+   "id": "3f472721fec155a8",
+   "title": "Mares：掘金今夏有了变化，戈登不满被卷入交易讨论",
+   "url": "https://m.hupu.com/bbs/644728197",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:34:23+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets"
+   ],
+   "players": [
+    "aaron-gordon"
+   ]
+  },
+  {
+   "id": "d57357a7ee330297",
+   "title": "阿贾-威尔逊：他人觉得克拉克是联盟门面，也不会让我不高兴",
+   "url": "https://m.hupu.com/bbs/644728191",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:34:08+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "caitlin-clark"
+   ]
+  },
+  {
+   "id": "81eb61b9a9f04ce8",
+   "title": "巴特勒谈交易流言：如果勇士觉得送走我最好，我也不会争辩",
+   "url": "https://m.hupu.com/bbs/644728126",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:29:59+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "warriors"
+   ],
+   "players": [
+    "jimmy-butler"
+   ]
+  },
+  {
+   "id": "8e224dffea5d8783",
+   "title": "NBA公布11月社区援助奖，骑士中锋贾勒特-阿伦当选",
+   "url": "https://m.hupu.com/bbs/644728057",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:26:29+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "cavaliers"
+   ],
+   "players": []
+  },
+  {
+   "id": "2279b0fa2c749ec7",
+   "title": "路威：湖人让我想起01年76人，球员都清楚自己的角色",
+   "url": "https://m.hupu.com/bbs/644728029",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:24:34+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "76ers",
+    "lakers"
+   ],
+   "players": []
+  },
+  {
+   "id": "bc19fc7349731950",
+   "title": "慈世平：詹姆斯值得湖人为他立雕像，园区冠军也是冠军",
+   "url": "https://m.hupu.com/bbs/644727786",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:09:48+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "lakers"
+   ],
+   "players": [
+    "lebron-james"
+   ]
+  },
+  {
+   "id": "c74d6c0a79717cd9",
+   "title": "Stein：掘金交易结果好于预期，也为此付出了高昂代价",
+   "url": "https://m.hupu.com/bbs/644727781",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:09:37+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets"
+   ],
+   "players": []
+  },
+  {
+   "id": "2fd42ce457227ee7",
+   "title": "CP：昨晚黄蜂拒绝戈登加首轮签交易里德，认为后者价值更高",
+   "url": "https://m.hupu.com/bbs/644727721",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:06:42+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "hornets"
+   ],
+   "players": [
+    "aaron-gordon"
+   ]
+  },
+  {
+   "id": "50f39d6e7391b06b",
+   "title": "Stein：掘金暂无换帅意向，交易给阿德尔曼争取了时间",
+   "url": "https://m.hupu.com/bbs/644727656",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:03:35+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets"
+   ],
+   "players": []
+  },
+  {
+   "id": "74fdbbeb5aedd444",
+   "title": "英格尔斯评NBA生涯最强队友：爱德华兹和字母哥并列",
+   "url": "https://m.hupu.com/bbs/644727605",
+   "source": "虎扑",
+   "ts": "2026-12-18T00:01:40+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "anthony-edwards",
+    "giannis"
+   ]
+  },
+  {
+   "id": "9c7d4529c02f0985",
+   "title": "慈世平：湖人应该为詹姆斯立雕像 园区冠军也是冠军",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b240dcecf4bfnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "lakers"
+   ],
+   "players": [
+    "lebron-james"
+   ]
+  },
+  {
+   "id": "6dd8bad6db349ae0",
+   "title": "当面追平詹姆斯？弗拉格20岁前30+场次达19场 仅差詹姆斯1场",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b240a7d20acbnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "lebron-james"
+   ]
+  },
+  {
+   "id": "9418400d24373c89",
+   "title": "都有望出战！杰伦·布朗、迪恩·韦德和新秀菲隆参加了今天的训练",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b24094aa0c7anative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "jaylen-brown",
+    "dwyane-wade"
+   ]
+  },
+  {
+   "id": "84f9ff8bc84349c1",
+   "title": "MacMahon：到季后赛 相比湖人我更看好森林狼 华子健康是最大变数",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b241439a650dnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "timberwolves",
+    "lakers"
+   ],
+   "players": [
+    "anthony-edwards"
+   ]
+  },
+  {
+   "id": "ac4f2a3f497ae760",
+   "title": "MacMahon：东契奇&里夫斯是联盟最佳双人组 不只是最佳后场",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b2412bcdbca2native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "luka-doncic",
+    "austin-reaves"
+   ]
+  },
+  {
+   "id": "30ed410fca940f4b",
+   "title": "考辛斯：东契奇是货真价实的MVP候选人 他目前打出了生涯最佳表现",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b241130a6c58native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "luka-doncic",
+    "demarcus-cousins"
+   ]
+  },
+  {
+   "id": "c8a41298b665edde",
+   "title": "A·史密斯：东契奇首节31分超科比叹为观止 唯一遗憾华子不在场上",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b240fe7102e1native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "luka-doncic",
+    "anthony-edwards",
+    "kobe-bryant"
+   ]
+  },
+  {
+   "id": "a18955a42c12c18b",
+   "title": "画面太美！美媒模拟交易：勇士送追梦+波津+穆迪+首轮换浓眉",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b240dce64cccnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "warriors"
+   ],
+   "players": [
+    "anthony-davis",
+    "draymond-green"
+   ]
+  },
+  {
+   "id": "875422c01204abce",
+   "title": "美人鱼上岸了！李月汝晒海边写真 这也太美了",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b24143815fednative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "li-yueru"
+   ]
+  },
+  {
+   "id": "b2520e355cbf2959",
+   "title": "Amick：骑士曾不愿为字母哥送走莫布里 如今回看不太明智",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b2416de26375native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "cavaliers"
+   ],
+   "players": [
+    "giannis"
+   ]
+  },
+  {
+   "id": "084ab7312cbbef3c",
+   "title": "Bobby Marks：维金斯下季年薪近乎减半 是重要交易筹码",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b240bd3add12native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "andrew-wiggins"
+   ]
+  },
+  {
+   "id": "f815daec2519af7a",
+   "title": "评论员：不理解为何总有球队在哈登身上自找麻烦 米切尔运球太多",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b2416ded3dcfnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "donovan-mitchell",
+    "james-harden"
+   ]
+  },
+  {
+   "id": "2e3303a5859c000c",
+   "title": "MacMahon：阿伦有很大的可能离开骑士 莫布里将正式出任首发中锋",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b2417213d204native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "cavaliers"
+   ],
+   "players": []
+  },
+  {
+   "id": "750d630bf22225cb",
+   "title": "Amick：其他球队指出自从哈登加盟后 骑士进攻就没以前有创造力了",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b2416de84d9enative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "cavaliers"
+   ],
+   "players": [
+    "james-harden"
+   ]
+  },
+  {
+   "id": "66f2e15cd1fb590a",
+   "title": "MacMahon：骑士近10场防守联盟垫底 哈登和米切尔都不积极防守",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b24152f2ead5native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "cavaliers"
+   ],
+   "players": [
+    "donovan-mitchell",
+    "james-harden"
+   ]
+  },
+  {
+   "id": "76aa293e7937d888",
+   "title": "人品和球技兼修！骑士中锋阿伦获得11月社区关怀奖 生涯第二次",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b240aa206083native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "cavaliers"
+   ],
+   "players": []
+  },
+  {
+   "id": "7c655539599b38be",
+   "title": "美记：掘金仍可能用卡梅隆·约翰逊去和黄蜂换纳兹·里德",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b24171dee4f1native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets",
+    "hornets"
+   ],
+   "players": []
+  },
+  {
+   "id": "722da1aebb06f020",
+   "title": "体育画报评戈登交易：快船获评A 掘金送走宝贵首轮获B+",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b240dce23fc3native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "clippers",
+    "nuggets"
+   ],
+   "players": [
+    "aaron-gordon"
+   ]
+  },
+  {
+   "id": "e25d85bd44780dda",
+   "title": "美记：掘金暂时不会交易穆雷了 我认为他和约基奇会同留或同走",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b24113546cafnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets"
+   ],
+   "players": [
+    "nikola-jokic"
+   ]
+  },
+  {
+   "id": "2a375e49f360c41f",
+   "title": "队记：交易戈登说明掘金意识到阵容短板 邓恩&小琼斯完美契合约穆",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b240cbf71b7cnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets"
+   ],
+   "players": [
+    "aaron-gordon"
+   ]
+  },
+  {
+   "id": "54f747e91c88b263",
+   "title": "Siegel：在和快船交易前 掘金用戈登+31年首轮报价里德被黄蜂拒绝",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b2408470d392native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "clippers",
+    "nuggets",
+    "hornets"
+   ],
+   "players": [
+    "aaron-gordon"
+   ]
+  },
+  {
+   "id": "5d380ecd57f4ebf9",
+   "title": "本季场均8.6分&命中率35.5%！美记：黄蜂对交易施罗德持开放态度",
+   "url": "https://news.zhibo8.com/nba/2026-12-18/6b2409310851anative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-18T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "hornets"
+   ],
+   "players": []
+  },
+  {
+   "id": "a39a622a0b6094b6",
+   "title": "官方：约基奇、莫兰特因冲突各被罚款2.5万美元",
+   "url": "https://m.hupu.com/bbs/644727392",
+   "source": "虎扑",
+   "ts": "2026-12-17T23:50:11+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "nikola-jokic",
+    "ja-morant"
+   ]
+  },
+  {
+   "id": "7ae8ddcce89dbef3",
+   "title": "凯尔特人官方：球队正式与篮球运营总裁史蒂文斯续约多年",
+   "url": "https://m.hupu.com/bbs/644726995",
+   "source": "虎扑",
+   "ts": "2026-12-17T23:26:21+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "celtics"
+   ],
+   "players": []
+  },
+  {
+   "id": "07f807940166e26b",
+   "title": "官方公布老鹰vs掘金裁判名单：主裁马克-戴维斯",
+   "url": "https://m.hupu.com/bbs/644725725",
+   "source": "虎扑",
+   "ts": "2026-12-17T22:17:16+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets",
+    "hawks"
+   ],
+   "players": [
+    "anthony-davis"
+   ]
+  },
+  {
+   "id": "e402e4c19c9d4ddb",
+   "title": "官方公布独行侠vs76人裁判名单：主裁肖恩-赖特",
+   "url": "https://m.hupu.com/bbs/644725724",
+   "source": "虎扑",
+   "ts": "2026-12-17T22:17:16+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "mavericks",
+    "76ers"
+   ],
+   "players": []
+  },
+  {
+   "id": "610dd39ce47e1a78",
+   "title": "Sidery：骑士&热火&湖人&步行者&雷霆均已询价琼斯",
+   "url": "https://m.hupu.com/bbs/644725589",
+   "source": "虎扑",
+   "ts": "2026-12-17T22:12:01+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "pacers",
+    "lakers",
+    "thunder",
+    "cavaliers",
+    "heat"
+   ],
+   "players": []
+  },
+  {
+   "id": "36eb63d23e86a159",
+   "title": "ESPN预测明日老鹰对阵掘金：掘金胜率54.7%",
+   "url": "https://m.hupu.com/bbs/644725363",
+   "source": "虎扑",
+   "ts": "2026-12-17T22:00:01+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets",
+    "hawks"
+   ],
+   "players": []
+  },
+  {
+   "id": "73170b8b23b2488f",
+   "title": "Sidery：掘金黄蜂正围绕里德展开积极的交易谈判",
+   "url": "https://m.hupu.com/bbs/644725207",
+   "source": "虎扑",
+   "ts": "2026-12-17T21:52:41+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets",
+    "hornets"
+   ],
+   "players": []
+  },
+  {
+   "id": "d1c9c329265de7d7",
+   "title": "Sidery：预计勇士将以铂金+追梦+穆迪+选秀权为筹码追逐AD",
+   "url": "https://m.hupu.com/bbs/644724909",
+   "source": "虎扑",
+   "ts": "2026-12-17T21:39:27+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "warriors"
+   ],
+   "players": [
+    "draymond-green"
+   ]
+  },
+  {
+   "id": "b00862ff7df3a3b9",
+   "title": "快船总经理谈邓恩&琼斯&八村垒：他们都是球队的重要贡献者",
+   "url": "https://m.hupu.com/bbs/644724724",
+   "source": "虎扑",
+   "ts": "2026-12-17T21:31:56+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "clippers"
+   ],
+   "players": [
+    "rui-hachimura"
+   ]
+  },
+  {
+   "id": "bc6b6130591e5a21",
+   "title": "伦纳德调查细节：还查出另外至少3份和快船合作商家的代言",
+   "url": "https://m.hupu.com/bbs/644724509",
+   "source": "虎扑",
+   "ts": "2026-12-17T21:25:14+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "clippers"
+   ],
+   "players": [
+    "kawhi-leonard"
+   ]
+  },
+  {
+   "id": "a41f0047cab9ff7f",
+   "title": "广东今日全场仅得55分，创96-97赛季至今队史单场最低得分",
+   "url": "https://m.hupu.com/bbs/644724450",
+   "source": "虎扑",
+   "ts": "2026-12-17T21:24:02+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "40639b3217a5ea92",
+   "title": "风光旖旎！波尔津吉斯Ins分享自己度假时的风景照",
+   "url": "https://m.hupu.com/bbs/644724229",
+   "source": "虎扑",
+   "ts": "2026-12-17T21:17:52+08:00",
+   "precision": "minute",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "kristaps-porzingis"
+   ]
+  },
+  {
    "id": "6592ef633069f283",
    "title": "CP：库里缺阵的比赛里，勇士净效率值-140",
    "url": "https://m.hupu.com/bbs/644718982",
@@ -5829,6 +6586,794 @@
    "players": [
     "dillon-brooks"
    ]
+  },
+  {
+   "id": "498eda0f588324ab",
+   "title": "浓眉去哪儿？下家预测：勇士28%高居第一 76人&猛龙紧随其后",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b2404e3eaf16native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "76ers",
+    "warriors",
+    "raptors"
+   ],
+   "players": [
+    "anthony-davis"
+   ]
+  },
+  {
+   "id": "10067a5f047ef412",
+   "title": "夸梅：科比想证明离开奥尼尔也能夺冠 詹姆斯却不断寻找帮手",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b24021c28a01native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "lebron-james",
+    "shaquille-oneal",
+    "kobe-bryant"
+   ]
+  },
+  {
+   "id": "0d6e7e67446d4ab6",
+   "title": "抢手货！美记：大洛成交易市场香饽饽 湖人&勇士&76人等多队有意",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23fe704c439native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "76ers",
+    "lakers",
+    "warriors"
+   ],
+   "players": []
+  },
+  {
+   "id": "5538a8e299deccc1",
+   "title": "夸梅：詹姆斯不愿接受角色球员定位 这就是湖人送走他的原因",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23fce611f03native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "lakers"
+   ],
+   "players": [
+    "lebron-james"
+   ]
+  },
+  {
+   "id": "8290ab61f26ec515",
+   "title": "夸梅·布朗：詹姆斯才是76人输球的原因 为打到45岁不愿身体对抗",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23fac794283native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "76ers"
+   ],
+   "players": [
+    "lebron-james"
+   ]
+  },
+  {
+   "id": "7be58aea1ce2b3c2",
+   "title": "夸梅·布朗：期待东契奇大战詹姆斯 但我觉得后者不敢应战会轮休",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23f95ce68f0native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "lebron-james",
+    "luka-doncic"
+   ]
+  },
+  {
+   "id": "a5e15a1e244ef7f8",
+   "title": "阿里纳斯：我对乔丹/科比/詹姆斯这三位GOAT都砍过40+ 历史唯一",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23f2ef1186bnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "gilbert-arenas",
+    "lebron-james",
+    "kobe-bryant",
+    "michael-jordan"
+   ]
+  },
+  {
+   "id": "354528397fafdfef",
+   "title": "总决赛对阵概率:绿军vs马刺11%最高 76人vs马刺第2 绿军vs火箭第6",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23ec6f9f60fnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "76ers",
+    "rockets",
+    "spurs",
+    "celtics"
+   ],
+   "players": []
+  },
+  {
+   "id": "d2ded5875152576a",
+   "title": "名嘴夏普：恩比德这种身高投篮命中率却极低 他回不到巅峰了",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23eac5c84fenative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "joel-embiid",
+    "shaedon-sharpe"
+   ]
+  },
+  {
+   "id": "9243ab5923a26fcb",
+   "title": "76人队记：即使不考虑合同情况 恩比德也比戴维斯更出色",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23e74a4f006native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "76ers"
+   ],
+   "players": [
+    "joel-embiid",
+    "anthony-davis"
+   ]
+  },
+  {
+   "id": "1f88a1940b9ad285",
+   "title": "队记：消息人士并未表示76人已经和奇才就交易浓眉展开认真谈判",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23d815b219bnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "76ers",
+    "wizards"
+   ],
+   "players": [
+    "anthony-davis"
+   ]
+  },
+  {
+   "id": "b7751033e779236d",
+   "title": "NBA彩经：独行侠拿下76人 开拓者击败步行者 老鹰难敌掘金",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23c196b4564native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "mavericks",
+    "trail-blazers",
+    "76ers",
+    "pacers",
+    "nuggets",
+    "hawks"
+   ],
+   "players": []
+  },
+  {
+   "id": "7b034ff6453b3f6e",
+   "title": "人均躺赚6亿多🤑！185亿美元扩军费将由现有30支球队老板平分！",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23bb29e49c0native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "9c2b7d50f7b69cc4",
+   "title": "阿里纳斯谈MVP之争：东契奇仅多文班4分 但关键球&防守被文班压制",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23f3fddb18dnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "gilbert-arenas",
+    "luka-doncic",
+    "victor-wembanyama"
+   ]
+  },
+  {
+   "id": "cee4fc11cf75308f",
+   "title": "美记：骑士、热火、湖人等队近期就琼斯的潜在交易与鹈鹕接洽",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23eeaa62202native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "lakers",
+    "pelicans",
+    "cavaliers",
+    "heat"
+   ],
+   "players": []
+  },
+  {
+   "id": "1bce06e3de4aa945",
+   "title": "勇记：若勇士现在交易波津 很可能要吃下未来合同或搭上其他资产",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23d38216400native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "warriors"
+   ],
+   "players": []
+  },
+  {
+   "id": "135b91b7e5bbd75b",
+   "title": "队记：勇士正积极试探奇才对戴维斯的要价 梭哈交易至少得等4-6周",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23d26bb6781native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "warriors",
+    "wizards"
+   ],
+   "players": [
+    "anthony-davis"
+   ]
+  },
+  {
+   "id": "368b4d772adf6259",
+   "title": "官方：约基奇踢裆莫兰特的动作被追加为一级恶意犯规",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b240520401cenative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "nikola-jokic",
+    "ja-morant"
+   ]
+  },
+  {
+   "id": "79171bc36d4b3b24",
+   "title": "没有禁赛！NBA官方：约基奇&莫兰特各罚25000美元 补吹约基奇恶犯",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b2403dc3c63anative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "nikola-jokic",
+    "ja-morant"
+   ]
+  },
+  {
+   "id": "40c0cda628a92d29",
+   "title": "弗格使用招牌骗罚球！巩晓彬：弗格这绝活是杨鸣教的",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b240477aae5anative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "a52c89884883f59b",
+   "title": "CBA常规赛第14轮最佳阵容：胡金秋 郭昊文 蒋祺禹 尼克斯 里勒",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23fb6dcb2bfnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "knicks"
+   ],
+   "players": []
+  },
+  {
+   "id": "ec449311409d33e8",
+   "title": "WCBA今日综述：全华班浙江大胜陕西 北京女篮豪取6连胜",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23fa3eb898enative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "afeddf3161d104cc",
+   "title": "广东主帅:我们在下半场把球队气质丢掉了 年轻人要理解他们的定位",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23f7962a8denative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "55620fee4c3d353d",
+   "title": "阿祖布克：全体队员都要更好地执行自己在场上的任务和角色",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23f68e275f6native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "devin-booker"
+   ]
+  },
+  {
+   "id": "3e965b1905eef0c8",
+   "title": "环境造就人！巩晓彬：现在条件太好了 年轻球员克服困难的能力差",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23f406784d7native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "c15b4e696732a035",
+   "title": "贺天举晒邀请函：辽宁男篮将于12月25日在主场退役哈德森的球衣",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23ead9239c4native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "fe32ff0523efcf07",
+   "title": "NBL常规赛第七轮赛果 长沙勇胜豪取七连胜 合肥狂风斩获六连胜",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23ea4b025e8native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "5b64c0ce6b350a12",
+   "title": "都眼泪汪汪了！广东男篮主教练的孩子在场边埋着头 不敢再看比赛",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23e8f210175native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "1a165a27ace519f6",
+   "title": "全场只得了55分！在杜锋离开这支球队之后 广东的气质完全没了",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23e758b69cdnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "2fa587a497edb3bf",
+   "title": "贵州猛龙主场迎战烟台白燕！本场比赛高光时刻不容错过！",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23e702db7aenative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "raptors"
+   ],
+   "players": []
+  },
+  {
+   "id": "845d77e5dd3d6d4e",
+   "title": "直播吧x咪咕【吧友评选】CBA第14轮最佳球员",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23d931b410dnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "150fe92858c67278",
+   "title": "媒体人：广东年轻一代的侧翼水平比较平庸 阿祖布克今天没拖后腿",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23e55b7bb18native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "devin-booker"
+   ]
+  },
+  {
+   "id": "82f5af6c08e6fda0",
+   "title": "CBA常规赛第14轮：广东不敌浙江 上海险胜宁波 北京击败辽宁",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23d653d9af2native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "f87c4deb047912b7",
+   "title": "马健：火箭主力是争冠级别替补瞬间掉一档 垃圾时间被追了25分",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23edced6277native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "rockets"
+   ],
+   "players": []
+  },
+  {
+   "id": "54f51231159d6647",
+   "title": "会去哪？美媒晒贾马尔·穆雷五大下家：猛龙/火箭/老鹰/魔术/活塞",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23ead141980native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "rockets",
+    "raptors",
+    "pistons",
+    "magic",
+    "hawks"
+   ],
+   "players": [
+    "jamal-murray"
+   ]
+  },
+  {
+   "id": "fef6f4d403a551be",
+   "title": "上篮&扣篮命中率最佳榜：哈珀73.1%居首 力压约基奇&文班等内线",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23ef7e42f94native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "nikola-jokic",
+    "victor-wembanyama"
+   ]
+  },
+  {
+   "id": "fa9a23750b071acf",
+   "title": "名记：绿军近期打听了浓眉的情况 但目前他们的兴趣只是名义上的",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23f3940903cnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "celtics"
+   ],
+   "players": [
+    "anthony-davis"
+   ]
+  },
+  {
+   "id": "5638a28c58caf6a8",
+   "title": "建队基石！官方：凯尔特人与篮球运营总裁史蒂文斯签多年续约合同",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23f29631f00native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "celtics"
+   ],
+   "players": []
+  },
+  {
+   "id": "247661f886163bef",
+   "title": "分区第一！基德：从攻防两端来看 凯尔特人是东部最好的球队",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23eb9b97868native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "celtics"
+   ],
+   "players": []
+  },
+  {
+   "id": "8c70cd40fd88d086",
+   "title": "练出来了！加福德本赛季三分10中8 生涯前7年仅1中0",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23f11473873native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "daniel-gafford"
+   ]
+  },
+  {
+   "id": "d592b7accaca6cbe",
+   "title": "小瓦格纳：从小想打NBA但人人都说我没机会 德国仅德克在联盟成名",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23ed09d6febnative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "franz-wagner"
+   ]
+  },
+  {
+   "id": "3bef7fc80e0f5d2c",
+   "title": "上篮&扣篮命中率最差榜：布伦森47.9%第1 阿卡夫2 杰伦·格林5",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23ee1789e02native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "jalen-green",
+    "jalen-brunson"
+   ]
+  },
+  {
+   "id": "c2eec76e661e8133",
+   "title": "美记：热火开始听取关于维金斯的交易询价 球队有意狄龙",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23fe7c10282native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "heat"
+   ],
+   "players": [
+    "andrew-wiggins",
+    "dillon-brooks"
+   ]
+  },
+  {
+   "id": "fa9c789689d590dd",
+   "title": "马健：31年米切尔年薪7000万骑士或重建 快船拿到这个首轮很值钱",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23ed78b0058native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "clippers",
+    "cavaliers"
+   ],
+   "players": [
+    "donovan-mitchell"
+   ]
+  },
+  {
+   "id": "ff6c84cce9441398",
+   "title": "骑士媒体人：哈登并不是问题所在 他下场骑士都无法正常运转",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23ec250dd15native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "cavaliers"
+   ],
+   "players": [
+    "james-harden"
+   ]
+  },
+  {
+   "id": "c300e1b30adc2a2a",
+   "title": "霍里：加兰曾是全明星 米切尔来到骑士后搞砸了加兰的一切",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23ec2cec411native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "cavaliers"
+   ],
+   "players": [
+    "donovan-mitchell",
+    "darius-garland"
+   ]
+  },
+  {
+   "id": "b1298c925d4aa049",
+   "title": "又有新招式！哈登社媒晒使用“闪身步”视频：这招确实管用😂",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23e95827e03native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "james-harden"
+   ]
+  },
+  {
+   "id": "d6aebc9566c9d5d2",
+   "title": "杨鸣：即使在最好的时候 哈登也没在关键场次顶住压力",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23be35ef235native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": [
+    "james-harden"
+   ]
+  },
+  {
+   "id": "1a8a274edfdcacf5",
+   "title": "Stein：掘金在戈登交易中的收获超出我预期 但也付出了高昂的代价",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b2403a794003native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets"
+   ],
+   "players": [
+    "aaron-gordon"
+   ]
+  },
+  {
+   "id": "6e94958d998651f1",
+   "title": "还没完！美记：掘金仍在跟黄蜂接洽 讨论用黄忠+选秀权换里德",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23ef85983f5native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets",
+    "hornets"
+   ],
+   "players": []
+  },
+  {
+   "id": "2b0324e84e918af2",
+   "title": "快船代理总裁：戈登一直是联盟顶级的攻防兼备的大前锋之一",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23e513dac98native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "clippers"
+   ],
+   "players": [
+    "aaron-gordon"
+   ]
+  },
+  {
+   "id": "92fd13cddb26d235",
+   "title": "你认为球队应该如何对待状态下滑的夺冠功臣🤔？",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23b39ac1ebenative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [],
+   "players": []
+  },
+  {
+   "id": "c8164f1fd7543fd8",
+   "title": "薪资专家：掘金总提前透支首轮签但回报却很少 或是要考虑奢侈税",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23d54fdc9e2native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets"
+   ],
+   "players": []
+  },
+  {
+   "id": "84a7970ad80419bd",
+   "title": "猛龙或全力追求！美媒：穆雷在距离多伦多1.5小时车程的地方长大",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23d5ab2b690native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "raptors"
+   ],
+   "players": []
+  },
+  {
+   "id": "e0d51a752417db91",
+   "title": "5年掘金生涯结束！戈登留下1冠+无数高光 表现断崖下滑真相是什么",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b238d5a5477enative.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "nuggets"
+   ],
+   "players": [
+    "aaron-gordon"
+   ]
+  },
+  {
+   "id": "81a3e5f5b15379a8",
+   "title": "美媒：交易伦纳德令快船失主动权 促成工会协议无缘仲裁",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23faed96932native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "clippers"
+   ],
+   "players": [
+    "kawhi-leonard"
+   ]
+  },
+  {
+   "id": "c74e651e22788d47",
+   "title": "鹈鹕老板：正与肯塔基州长沟通搬迁可能 但我绝不想离开新奥尔良",
+   "url": "https://news.zhibo8.com/nba/2026-12-17/6b23f144add84native.htm",
+   "source": "直播吧",
+   "ts": "2026-12-17T00:00:00+08:00",
+   "precision": "day",
+   "first_seen": "2026-12-18T01:17:50+08:00",
+   "teams": [
+    "pelicans"
+   ],
+   "players": []
   },
   {
    "id": "0dce64c87c379033",
